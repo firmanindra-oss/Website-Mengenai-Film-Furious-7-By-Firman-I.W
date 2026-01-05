@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furious 7 - About</title>
+    <style>
+        /* CSS untuk tampilan keren dan menarik */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            overflow-x: hidden;
+        }
+        header {
+            text-align: center;
+            padding: 100px 20px;
+            background-image: url('gambaruas11.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+        }
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+        nav {
+            background-color: #020617;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        nav a {
+            color: #e5e7eb;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #e55a2b;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+        .section:hover {
+            transform: scale(1.02);
+        }
+        .poster {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .poster img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 0px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        .cast {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .cast-member {
+            text-align: center;
+            width: 150px;
+        }
+        .cast-member img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+        .facts-container {
+            border-radius: 10px;
+            padding: 40px;
+        }
+        .fact-item {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 3px solid #ffffff;
+        }
+        .fact-item h3 {
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+        button {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s ease;
+        }
+        button:hover {
+            background: #e55a2b;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            margin-top: 40px;
+        }
+        .hidden {
+            display: none;
+        }
+        /* Animasi untuk elemen */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner -->
+    <header>
+        <h1>Furious 7</h1>
+        <p>Film aksi penuh adrenalin dari seri Fast & Furious</p>
+    </header>
+    
+    <!-- Navigasi/Menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="form.html">Form</a>
+    </nav>
+
+    <!-- Content -->
+    <div class="container">
+        <section class="section poster fade-in">
+            <h2>Poster Film</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/en/b/b8/Furious_7_poster.jpg" alt="Poster Furious 7" />
+        </section>
+
+        <section class="section fade-in">
+            <h2>Tentang Pembuat Film Fast & Furious</h2>
+            <p>Seri Fast & Furious dimulai dengan film pertama berjudul "The Fast and the Furious" yang dirilis pada tahun 2001. Film ini diproduksi oleh Universal Pictures dan disutradarai oleh Rob Cohen. Produser utama seri ini adalah Neal H. Moritz, yang telah terlibat dalam hampir semua film dalam franchise ini. Moritz dikenal sebagai produser yang sukses di Hollywood, dengan kredit produksi di film seperti "I Am Legend" dan "Sonic the Hedgehog".</p>
+            <button id="toggleAbout">Baca Lebih Lanjut</button>
+            <div id="extraAbout" class="hidden">
+                <p>Film Furious 7, yang merupakan bagian ketujuh dari seri, disutradarai oleh James Wan, yang sebelumnya dikenal dengan film horor seperti "The Conjuring". Wan menggantikan Justin Lin, yang menyutradarai empat film sebelumnya. Lin sendiri adalah sutradara yang membawa seri ini ke tingkat internasional dengan fokus pada aksi balapan dan cerita keluarga. Produser eksekutif termasuk Vin Diesel, yang juga bermain sebagai Dominic Toretto, dan Michael Fottrell. Seri ini telah berkembang menjadi fenomena global, dengan anggaran produksi yang besar dan pendapatan box office yang mencapai miliaran dolar.</p>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Fakta tentang Pembuat</h2>
+            <div class="facts-container">
+                <div class="fact-item">
+                    <h3>Neal H. Moritz</h3>
+                    <p>Neal H. Moritz adalah produser utama yang telah memproduksi semua film Fast & Furious sejak film pertama pada tahun 2001. Ia mendirikan perusahaan produksi Original Film pada tahun 1998, yang telah menghasilkan lebih dari 100 film dengan pendapatan box office global mencapai lebih dari $20 miliar. Moritz dikenal dengan kemampuannya dalam mengembangkan franchise besar, termasuk seri seperti "Jump Street" dan "XXX". Selain Fast & Furious, ia juga terlibat dalam produksi film seperti "I Am Legend", "Sonic the Hedgehog", dan "Baywatch". Kontribusinya yang signifikan terhadap seri Fast & Furious termasuk pengembangan cerita yang lebih luas, dari balapan jalanan lokal menjadi petualangan internasional, serta pengelolaan anggaran produksi yang besar untuk adegan aksi spektakuler.</p>
+                </div>
+                <div class="fact-item">
+                    <h3>James Wan</h3>
+                    <p>James Wan adalah sutradara Australia yang mengambil alih penyutradaraan Furious 7 setelah Justin Lin. Wan, yang lahir pada tahun 1977, memulai kariernya dengan film horor independen seperti "Saw" pada tahun 2004, yang menjadi franchise sukses. Ia kemudian menyutradarai film horor lainnya seperti "Dead Silence", "Insidious", dan "The Conjuring" seri. Transisi Wan ke genre aksi dengan Furious 7 menunjukkan kemampuannya yang serbaguna, di mana ia membawa gaya sinematografi yang lebih gelap dan intens, termasuk adegan aksi yang inovatif seperti mobil terbang. Setelah Furious 7, Wan melanjutkan ke film superhero seperti "Aquaman" dan "Wonder Woman 1984", serta mendirikan Atomic Monster Productions. Kontribusinya pada Furious 7 termasuk penghormatan emosional untuk Paul Walker dan peningkatan skala produksi.</p>
+                </div>
+                <div class="fact-item">
+                    <h3>Justin Lin</h3>
+                    <p>Justin Lin adalah sutradara Taiwan-Amerika yang menyutradarai empat film Fast & Furious sebelum Furious 7, yaitu film ketiga hingga keenam. Lahir pada tahun 1971, Lin memulai kariernya dengan film independen seperti "Shopping for Fangs" dan "Better Luck Tomorrow". Ia bergabung dengan seri Fast & Furious pada tahun 2006 dengan "The Fast and the Furious: Tokyo Drift", yang memperkenalkan karakter Han Lue. Lin dikenal dengan gaya aksi yang cepat dan dinamis, serta fokus pada cerita keluarga dan persahabatan. Di bawah arahan Lin, seri ini berkembang dari cerita lokal menjadi petualangan global, dengan lokasi syuting di berbagai negara seperti Brasil, Jepang, dan Abu Dhabi. Setelah meninggalkan seri, Lin menyutradarai film seperti "Star Trek Beyond" dan "Ghosted". Pengaruhnya pada franchise sangat besar, menjadikan Fast & Furious sebagai salah satu seri film aksi terlaris sepanjang masa.</p>
+                </div>
+                <div class="fact-item">
+                    <h3>Universal Pictures</h3>
+                    <p>Universal Pictures adalah studio film Amerika yang didirikan pada tahun 1912 oleh Carl Laemmle, dan sekarang merupakan bagian dari Comcast melalui NBCUniversal. Studio ini telah mendistribusikan semua film Fast & Furious sejak awal, dengan investasi besar dalam franchise yang telah menghasilkan pendapatan box office global lebih dari $7 miliar untuk seri ini saja. Universal dikenal dengan produksi film blockbuster seperti "Jurassic World", "Minions", dan "Despicable Me". Dalam konteks Fast & Furious, Universal telah mendukung pengembangan seri dari film kecil menjadi fenomena budaya pop, termasuk pemasaran internasional dan kolaborasi dengan aktor seperti Vin Diesel dan Dwayne Johnson. Studio ini juga bertanggung jawab atas distribusi musik dan merchandise terkait, memperluas jangkauan franchise ke luar bioskop. Kontribusi Universal termasuk dukungan finansial untuk anggaran produksi yang tinggi, yang memungkinkan adegan aksi yang spektakuler dan efek visual canggih.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Firman Indra Wiguna (251011700321) | 01SIFP005 | UAS Pemrograman Web 1</p>
+    </footer>
+
+    <script>
+        // JavaScript untuk interaktivitas
+        document.getElementById('toggleAbout').addEventListener('click', function() {
+            const extra = document.getElementById('extraAbout');
+            if (extra.classList.contains('hidden')) {
+                extra.classList.remove('hidden');
+                this.textContent = 'Sembunyikan';
+            } else {
+                extra.classList.add('hidden');
+                this.textContent = 'Baca Lebih Lanjut';
+            }
+        });
+
+        // Animasi fade-in saat scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.fade-in');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
